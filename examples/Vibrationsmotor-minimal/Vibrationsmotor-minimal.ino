@@ -16,7 +16,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Vibration_Motor_v1.2_minimal.ino");
+    Serial.println("Vibrationsmotor-minimal.ino");
 
     // der Motor ist ein Ausgang
     pinMode(motorPin, OUTPUT);
