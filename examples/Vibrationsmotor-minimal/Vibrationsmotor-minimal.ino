@@ -1,5 +1,6 @@
 // minimal Beispiel für den Vibrations Motor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Vibration_Motor_v1.2
 
 // Pin, an dem der Vibrations Motor angeschlossen ist
 const int motorPin = 2;
